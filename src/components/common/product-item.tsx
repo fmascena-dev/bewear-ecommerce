@@ -22,6 +22,7 @@ const ProductItem = ({ product, textContainerClassName }: ProductItemProps) => {
       <Image
         src={firstVariant.imageUrl}
         alt={firstVariant.name}
+        sizes="100vw"
         width={0}
         height={0}
         className="h-auto w-full rounded-3xl"
